@@ -1,9 +1,9 @@
 const express = require("express")
-const env = require()
 const app = express()
+const dotenv = require("dotenv/config")
 
-const PORT = "8080"
-const HOST = "localhost"
+const PORT = process.env.PORT ? process.env.PORT : "8080"
+const HOST = process.env.HOST ? process.env.HOST : "localhost"
 
 app.get("/", (req, res)=>{
     res.send("Home")
